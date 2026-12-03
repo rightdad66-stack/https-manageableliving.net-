@@ -36,7 +36,7 @@ export default function AboutSection() {
                 {/* Main photo — Vantage Pointe exterior */}
                 <div className="rounded-4 overflow-hidden shadow-lg position-relative flex-fill" style={{ minHeight: "320px" }}>
                   <Image
-                    src="/vantage-pictures/1.png"
+                    src="/vantage-pictures/2.png"
                     alt="Manageable Living Vantage Pointe sober living home exterior in League City TX"
                     fill
                     style={{ objectFit: "cover", objectPosition: "center 30%" }}

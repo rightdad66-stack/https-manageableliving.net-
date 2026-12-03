@@ -69,7 +69,7 @@ export default function Page() {
         <article className="col-lg-6 col-12 d-flex flex-column card border-0 shadow-sm rounded-4 p-0 bg-charcoal mb-4 overflow-hidden">
           <div className="position-relative" style={{ height: "300px" }} aria-hidden="true">
             <span className="position-absolute top-0 start-0 m-3 bg-warning text-light px-3 py-1 rounded-pill fw-bold small shadow-sm z-index-1">Home 2</span>
-            <img src="/vantage-pictures/1.png" alt="Beautiful exterior of Vantage Pointe sober living home in League City Texas" className="img-fluid rounded-4 shadow" width="600" height="450" loading="lazy" decoding="async" />
+            <img src="/vantage-pictures/2.png" alt="Beautiful exterior of Vantage Pointe sober living home in League City Texas" className="img-fluid rounded-4 shadow" width="600" height="450" loading="lazy" decoding="async" />
           </div>
           <div className="p-4 p-md-5 d-flex flex-column flex-grow-1">
             <span className="text-uppercase text-secondary small fw-bold mb-2 d-block" style={{ letterSpacing: "0.05em" }}>League City, TX</span>

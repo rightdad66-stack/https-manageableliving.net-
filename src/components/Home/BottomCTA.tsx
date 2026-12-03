@@ -8,7 +8,7 @@ export default function BottomCTA() {
     <section className="position-relative text-light py-5 text-center overflow-hidden" style={{ minHeight: "520px" }}>
       {/* Background: Vantage Pointe exterior as full bleed */}
       <Image
-        src="/vantage-pictures/1.png"
+        src="/vantage-pictures/2.png"
         alt="Manageable Living sober home exterior"
         fill
         style={{ objectFit: "cover", objectPosition: "center 35%" }}

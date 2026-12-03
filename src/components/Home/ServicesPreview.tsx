@@ -16,7 +16,7 @@ const homes = [
     highlight: "Modern open-plan kitchen",
   },
   {
-    src: "/vantage-pictures/1.png",
+    src: "/vantage-pictures/2.png",
     alt: "Vantage Pointe exterior sober living home League City TX",
     name: "Vantage Pointe",
     tag: "Men's Home",

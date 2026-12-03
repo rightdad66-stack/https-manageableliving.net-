@@ -20,7 +20,6 @@ const amenities = [
 ];
 
 const photos = [
-  { src: "/vantage-pictures/1.png", alt: "Exterior front view of Vantage Pointe sober living home — 315 Vantage Pointe Circle, League City TX", label: "Exterior" },
   { src: "/vantage-pictures/2.png", alt: "Street view and surrounding neighborhood of Vantage Pointe residence", label: "Neighborhood" },
   { src: "/vantage-pictures/3.png", alt: "Back of property showing additional exterior features", label: "Exterior Side" },
   { src: "/vantage-pictures/4.png", alt: "Grand foyer and staircase inside Vantage Pointe home", label: "Foyer & Entry" },
@@ -198,7 +197,7 @@ export default function VantagePointePage() {
       {/* ═══════════════ HERO ═══════════════ */}
       <section className="vp-hero">
         <Image
-          src="/vantage-pictures/1.png"
+          src="/vantage-pictures/hero.jpg"
           alt="Front exterior of Vantage Pointe sober living home in League City Texas"
           fill
           priority

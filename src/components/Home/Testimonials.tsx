@@ -37,7 +37,6 @@ export default function Testimonials() {
         <div className="d-flex h-100">
           {[
             "/delasandri-pictures/11.png",
-            "/vantage-pictures/1.png",
             "/sue-drive-pictures/2.png",
             "/cottage-pictures/1.png",
           ].map((src, i) => (
