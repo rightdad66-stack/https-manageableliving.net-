@@ -54,8 +54,8 @@ export default function BottomCTA() {
           <a href="/admissions/" className="btn btn-warning rounded-pill px-5 py-3 fw-bold text-uppercase shadow" style={{ letterSpacing: "0.06em" }} aria-label="Apply for Admission to Manageable Living">
             Apply for Admission
           </a>
-          <a href="tel:0017134099594" className="btn btn-outline-light rounded-pill px-5 py-3 fw-bold text-uppercase" style={{ letterSpacing: "0.06em", borderColor: "rgba(255,255,255,0.2)" }} aria-label="Call Us 24/7">
-            📞 (713) 409-9594
+          <a href="tel:0017135681210" className="btn btn-outline-light rounded-pill px-5 py-3 fw-bold text-uppercase" style={{ letterSpacing: "0.06em", borderColor: "rgba(255,255,255,0.2)" }} aria-label="Call Us 24/7">
+            📞 (713) 568-1210
           </a>
         </SlideUp>
 

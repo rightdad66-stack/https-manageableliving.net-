@@ -127,7 +127,7 @@ export default function Hero() {
               {/* CTA buttons */}
               <div className="d-flex flex-column flex-sm-row gap-3">
                 <a
-                  href="tel:0017134099594"
+                  href="tel:0017135681210"
                   className="btn btn-warning rounded-pill px-5 py-3 fw-bold text-uppercase shadow"
                   style={{ letterSpacing: "0.06em", fontSize: "0.85rem" }}
                   aria-label="Call Manageable Living 24/7"

@@ -63,7 +63,7 @@ export default function AboutUsPage() {
             </p>
             <div className="d-flex flex-column flex-sm-row justify-content-center gap-3">
               <a href="/contact/" className="btn btn-dark rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" aria-label="Contact Manageable Living">CONTACT US</a>
-              <a href="tel:0017134099594" className="btn btn-warning rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" aria-label="Call Manageable Living now">CALL US NOW</a>
+              <a href="tel:0017135681210" className="btn btn-warning rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" aria-label="Call Manageable Living now">CALL US NOW</a>
             </div>
           </SlideUp>
         </div>

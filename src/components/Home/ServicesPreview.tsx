@@ -151,7 +151,7 @@ export default function ServicesPreview() {
                 <h3 className="text-white fw-bold mb-3" style={{ fontFamily: "var(--font-heading)", fontSize: "1.4rem" }}>Ready to Find Your Home?</h3>
                 <p style={{ color: "rgba(255,255,255,0.5)", fontSize: "0.85rem", lineHeight: 1.7 }} className="mb-4">Our team is available 24/7 to answer questions and guide you to the right residence.</p>
                 <a href="/our-homes/" className="btn btn-warning rounded-pill px-4 py-2 fw-bold text-uppercase shadow-sm mb-3" style={{ fontSize: "0.78rem", letterSpacing: "0.08em" }}>Browse All Homes</a>
-                <a href="tel:0017134099594" style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.78rem", textDecoration: "none" }}>📞 (713) 409-9594</a>
+                <a href="tel:0017135681210" style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.78rem", textDecoration: "none" }}>📞 (713) 568-1210</a>
               </div>
             </FadeIn>
           </div>

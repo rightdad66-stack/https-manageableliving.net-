@@ -51,8 +51,8 @@ export default function Footer() {
               Providing safe, structured, and supportive sober living environments in the Houston Bay Area since 2012.
             </p>
             <div className="d-flex flex-column gap-3 mb-4">
-              <a href="tel:0017134099594" className="text-light text-decoration-none hover-warning">
-                <i className="bi bi-telephone-fill text-warning me-3"></i>(713) 409-9594
+              <a href="tel:0017135681210" className="text-light text-decoration-none hover-warning">
+                <i className="bi bi-telephone-fill text-warning me-3"></i>(713) 568-1210
               </a>
               <a href="mailto:info@manageablegroup.com" className="text-light text-decoration-none hover-warning">
                 <i className="bi bi-envelope-fill text-warning me-3"></i>info@manageablegroup.com

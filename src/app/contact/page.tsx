@@ -47,7 +47,7 @@ export default function Page() {
                 </div>
                 
                 <div className="d-flex flex-wrap gap-3 mt-4">
-                  <a href="tel:0017134099594" className="btn btn-warning rounded-0 px-4 py-3 fw-bold text-uppercase shadow-sm hover-warning" style={{ fontSize: "0.8rem", letterSpacing: "0.1em" }}>
+                  <a href="tel:0017135681210" className="btn btn-warning rounded-0 px-4 py-3 fw-bold text-uppercase shadow-sm hover-warning" style={{ fontSize: "0.8rem", letterSpacing: "0.1em" }}>
                     Call Us Now &rarr;
                   </a>
                 </div>

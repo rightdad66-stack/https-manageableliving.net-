@@ -143,7 +143,7 @@ export default function Page() {
             <h2 className="h5 fw-bold mb-0 ms-3">24/7 Help & Crisis</h2>
           </div>
           <ul className="list-unstyled mb-0 d-flex flex-column gap-3">
-            <li><a href="tel:0017134099594" className="text-decoration-none text-light fw-medium hover-warning">24/7 Admissions Line</a></li>
+            <li><a href="tel:0017135681210" className="text-decoration-none text-light fw-medium hover-warning">24/7 Admissions Line</a></li>
             <li><a href="mailto:info@manageablegroup.com" className="text-decoration-none text-light fw-medium hover-warning">Secure Email Inquiry</a></li>
             <li><a href="tel:18006624357" className="text-decoration-none text-secondary small d-block ms-3 hover-warning">SAMHSA National Helpline</a></li>
             <li><a href="tel:911" className="text-decoration-none text-secondary small d-block ms-3 hover-warning">Emergency Services (911)</a></li>
@@ -175,7 +175,7 @@ export default function Page() {
       </p>
       <div className="d-flex flex-column flex-sm-row justify-content-center gap-3">
         <a href="/admissions/" className="btn btn-dark rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" aria-label="Apply online for Sober Living">APPLY ONLINE</a>
-        <a href="tel:0017134099594" className="btn btn-warning rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" aria-label="Call admissions now">CALL US 24/7</a>
+        <a href="tel:0017135681210" className="btn btn-warning rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" aria-label="Call admissions now">CALL US 24/7</a>
       </div>
     </div>
   </section>

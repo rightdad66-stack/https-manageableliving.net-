@@ -168,7 +168,7 @@ export default function Page() {
               <strong>Manageable Living LLC</strong><br />
               Attn: Privacy Officer / Care Team<br />
               League City & Kemah, Texas<br />
-              Phone: <a href="tel:0017134099594" style={{color: "var(--secondary, #888888)", fontWeight: "700", textDecoration: "none", }}>(713) 409-9594</a><br />
+              Phone: <a href="tel:0017135681210" style={{color: "var(--secondary, #888888)", fontWeight: "700", textDecoration: "none", }}>(713) 568-1210</a><br />
               Email: <a href="mailto:info@manageablegroup.com" style={{color: "var(--secondary, #888888)", fontWeight: "700", textDecoration: "none", }}>info@manageablegroup.com</a>
             </p>
           </article>
@@ -202,7 +202,7 @@ export default function Page() {
       </p>
       <div className="d-flex flex-column flex-sm-row justify-content-center gap-3">
         <a href="/admissions/" className="btn btn-dark rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" aria-label="Apply online for Sober Living">APPLY ONLINE</a>
-        <a href="tel:0017134099594" className="btn btn-warning rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" aria-label="Call admissions now">CALL US 24/7</a>
+        <a href="tel:0017135681210" className="btn btn-warning rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" aria-label="Call admissions now">CALL US 24/7</a>
       </div>
     </div>
   </section>

@@ -137,7 +137,7 @@ export default function Page() {
       </p>
       <div className="d-flex flex-column flex-sm-row justify-content-center gap-3">
         <a href="/contact/" className="btn btn-light rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm hover-warning" aria-label="Apply online for Sober Living Housing">APPLY ONLINE</a>
-        <a href="tel:0017134099594" className="btn btn-warning rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" aria-label="Call admissions now">CALL US 24/7</a>
+        <a href="tel:0017135681210" className="btn btn-warning rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" aria-label="Call admissions now">CALL US 24/7</a>
       </div>
     </div>
   </section>

@@ -332,11 +332,11 @@ export default function SueDrivePage() {
                       Apply for This Home
                     </Link>
                     <a
-                      href="tel:0017134099594"
+                      href="tel:0017135681210"
                       className="btn btn-outline-secondary w-100 fw-semibold rounded-pill py-2"
                       style={{ fontSize: "0.78rem", color: "rgba(255,255,255,0.6)", borderColor: "rgba(255,255,255,0.15)" }}
                     >
-                      📞 (713) 409-9594
+                      📞 (713) 568-1210
                     </a>
 
                     <hr style={{ borderColor: "rgba(255,255,255,0.08)", margin: "1.25rem 0" }} />
@@ -389,7 +389,7 @@ export default function SueDrivePage() {
         <Link href="/admissions/" className="btn btn-warning fw-bold text-uppercase rounded-pill flex-fill py-3" style={{ fontSize: "0.78rem", letterSpacing: "0.08em" }}>
           Apply Now
         </Link>
-        <a href="tel:0017134099594" className="btn btn-outline-light rounded-pill px-4 py-3" style={{ fontSize: "0.78rem" }}>
+        <a href="tel:0017135681210" className="btn btn-outline-light rounded-pill px-4 py-3" style={{ fontSize: "0.78rem" }}>
           📞 Call
         </a>
       </div>
@@ -410,7 +410,7 @@ export default function SueDrivePage() {
             <Link href="/admissions/" className="btn btn-warning rounded-pill px-5 py-3 fw-bold text-uppercase shadow-sm" style={{ letterSpacing: "0.08em" }}>
               Apply Online
             </Link>
-            <a href="tel:0017134099594" className="btn btn-outline-light rounded-pill px-5 py-3 fw-semibold text-uppercase" style={{ letterSpacing: "0.08em" }}>
+            <a href="tel:0017135681210" className="btn btn-outline-light rounded-pill px-5 py-3 fw-semibold text-uppercase" style={{ letterSpacing: "0.08em" }}>
               Call Us 24/7
             </a>
           </div>
