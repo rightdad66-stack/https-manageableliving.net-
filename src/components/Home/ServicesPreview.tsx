@@ -16,23 +16,13 @@ const homes = [
     highlight: "Modern open-plan kitchen",
   },
   {
-    src: "/vantage-pictures/2.png",
-    alt: "Vantage Pointe exterior sober living home League City TX",
-    name: "Vantage Pointe",
-    tag: "Men's Home",
-    location: "League City, TX",
-    href: "/our-homes/vantage-pointe/",
-    badge: "Home 2",
-    highlight: "Private patio & pool area",
-  },
-  {
     src: "/delasandri-pictures/11.png",
     alt: "Delasandri Lane sober living home exterior in Kemah TX — turquoise ranch-style",
     name: "Delasandri Lane",
     tag: "Women's Home",
     location: "Kemah, TX",
     href: "/our-homes/delasandri/",
-    badge: "Home 3",
+    badge: "Home 2",
     highlight: "Spacious coastal ranch",
   },
   {
@@ -42,7 +32,7 @@ const homes = [
     tag: "Women's Home",
     location: "Kemah, TX",
     href: "/our-homes/sue-drive/",
-    badge: "Home 4",
+    badge: "Home 3",
     highlight: "Warm brick ranch with porch",
   },
   {
@@ -52,7 +42,7 @@ const homes = [
     tag: "Women's Home",
     location: "Kemah, TX",
     href: "/our-homes/cottage-delasandri/",
-    badge: "Home 5",
+    badge: "Home 4",
     highlight: "Premium granite kitchen & 2 baths",
   },
 ];
@@ -65,7 +55,7 @@ export default function ServicesPreview() {
         <SlideUp className="text-center mb-5 pb-lg-2">
           <span className="badge bg-dark text-warning text-uppercase mb-3 px-3 py-2 fw-bold" style={{ letterSpacing: "0.1em", fontSize: "0.65rem" }}>Our Homes</span>
           <h2 className="fw-bold mb-4" style={{ fontFamily: "var(--font-heading)", fontSize: "clamp(2rem, 4vw, 3rem)" }}>
-            5 Homes Across League City &amp; Kemah
+            4 Homes Across League City &amp; Kemah
           </h2>
           <p className="text-secondary mx-auto" style={{ maxWidth: "640px", lineHeight: 1.8 }}>
             Every Manageable Living home is professionally managed, fully furnished, and designed for long-term sobriety. Choose from men's or women's residences.
@@ -74,15 +64,15 @@ export default function ServicesPreview() {
 
         {/* Gender filter strip */}
         <div className="d-flex flex-wrap justify-content-center gap-3 mb-5">
-          <span className="badge rounded-pill px-4 py-2 fw-semibold" style={{ background: "rgba(210, 175, 120, 0.1)", color: "var(--bs-primary)", border: "1px solid rgba(210, 175, 120, 0.3)", fontSize: "0.78rem" }}>♂ Men's Homes: League City</span>
+          <span className="badge rounded-pill px-4 py-2 fw-semibold" style={{ background: "rgba(210, 175, 120, 0.1)", color: "var(--bs-primary)", border: "1px solid rgba(210, 175, 120, 0.3)", fontSize: "0.78rem" }}>♂ Men's Home: League City</span>
           <span className="badge rounded-pill px-4 py-2 fw-semibold" style={{ background: "rgba(20,184,166,0.1)", color: "#2dd4bf", border: "1px solid rgba(20,184,166,0.3)", fontSize: "0.78rem" }}>♀ Women's Homes: Kemah</span>
         </div>
 
         {/* Home cards grid */}
-        <div className="masonry-grid">
+        <div className="row g-4">
           {homes.map((h, i) => (
-            <div className="masonry-item" key={h.name}>
-              <FadeIn delay={i * 0.1}>
+            <div className="col-md-6" key={h.name}>
+              <FadeIn delay={i * 0.1} className="h-100">
                 <a
                   href={h.href}
                   className="text-decoration-none d-block h-100"
@@ -95,14 +85,13 @@ export default function ServicesPreview() {
                     onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.transform = ""; (e.currentTarget as HTMLElement).style.boxShadow = ""; }}
                   >
                     {/* Photo */}
-                    <div className="position-relative w-100">
+                    <div className="position-relative w-100" style={{ height: "280px" }}>
                       <Image
                         src={h.src}
                         alt={h.alt}
-                        width={800}
-                        height={600}
-                        style={{ width: "100%", height: "auto", objectFit: "cover" }}
-                        sizes="(max-width: 576px) 100vw, (max-width: 992px) 50vw, 33vw"
+                        fill
+                        style={{ objectFit: "cover" }}
+                        sizes="(max-width: 768px) 100vw, 50vw"
                         loading="lazy"
                       />
                       <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(0,0,0,0.55) 0%, transparent 55%)" }} />
@@ -143,15 +132,19 @@ export default function ServicesPreview() {
             </div>
           ))}
 
-          {/* CTA card — 6th cell */}
-          <div className="masonry-item">
-            <FadeIn delay={0.5}>
-              <div className="card border-0 rounded-4 h-100 d-flex flex-column align-items-center justify-content-center text-center p-5 shadow-sm" style={{ background: "linear-gradient(135deg, #111 0%, #1a1a0e 100%)", minHeight: "340px" }}>
-                <span className="badge text-warning text-uppercase mb-3 px-3 py-2" style={{ background: "rgba(210, 175, 120,0.1)", border: "1px solid rgba(210, 175, 120,0.3)", fontSize: "0.65rem", letterSpacing: "0.12em" }}>Beds Available Now</span>
-                <h3 className="text-white fw-bold mb-3" style={{ fontFamily: "var(--font-heading)", fontSize: "1.4rem" }}>Ready to Find Your Home?</h3>
-                <p style={{ color: "rgba(255,255,255,0.5)", fontSize: "0.85rem", lineHeight: 1.7 }} className="mb-4">Our team is available 24/7 to answer questions and guide you to the right residence.</p>
-                <a href="/our-homes/" className="btn btn-warning rounded-pill px-4 py-2 fw-bold text-uppercase shadow-sm mb-3" style={{ fontSize: "0.78rem", letterSpacing: "0.08em" }}>Browse All Homes</a>
-                <a href="tel:0017135681210" style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.78rem", textDecoration: "none" }}>📞 (713) 568-1210</a>
+          {/* CTA card — full-width horizontal banner */}
+          <div className="col-12">
+            <FadeIn delay={0.4}>
+              <div className="card border-0 rounded-4 d-flex flex-column flex-md-row align-items-center justify-content-between text-center text-md-start gap-4 p-4 p-md-5 shadow-sm" style={{ background: "linear-gradient(135deg, #111 0%, #1a1a0e 100%)" }}>
+                <div>
+                  <span className="badge text-warning text-uppercase mb-3 px-3 py-2" style={{ background: "rgba(210, 175, 120,0.1)", border: "1px solid rgba(210, 175, 120,0.3)", fontSize: "0.65rem", letterSpacing: "0.12em" }}>Beds Available Now</span>
+                  <h3 className="text-white fw-bold mb-2" style={{ fontFamily: "var(--font-heading)", fontSize: "1.4rem" }}>Ready to Find Your Home?</h3>
+                  <p style={{ color: "rgba(255,255,255,0.5)", fontSize: "0.85rem", lineHeight: 1.7, maxWidth: "560px" }} className="mb-0">Our team is available 24/7 to answer questions and guide you to the right residence.</p>
+                </div>
+                <div className="d-flex flex-column align-items-center align-items-md-end flex-shrink-0 gap-2">
+                  <a href="/our-homes/" className="btn btn-warning rounded-pill px-4 py-2 fw-bold text-uppercase shadow-sm" style={{ fontSize: "0.78rem", letterSpacing: "0.08em" }}>Browse All Homes</a>
+                  <a href="tel:0017135681210" style={{ color: "rgba(255,255,255,0.4)", fontSize: "0.78rem", textDecoration: "none" }}>📞 (713) 568-1210</a>
+                </div>
               </div>
             </FadeIn>
           </div>

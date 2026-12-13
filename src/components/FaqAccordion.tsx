@@ -52,7 +52,7 @@ const faqData = [
   {
     category: "living",
     question: "Where exactly are your homes located?",
-    answer: "We have five homes in the Houston Bay Area — two in League City and three in Kemah, Texas. Exact addresses are shared upon inquiry to protect resident privacy. All homes are in safe, quiet residential neighborhoods."
+    answer: "We have four homes in the Houston Bay Area — one in League City and three in Kemah, Texas. Exact addresses are shared upon inquiry to protect resident privacy. All homes are in safe, quiet residential neighborhoods."
   },
   {
     category: "living",

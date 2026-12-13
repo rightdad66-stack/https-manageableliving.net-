@@ -68,8 +68,8 @@ export default function StatsSplit() {
             {/* Feature rows with real photo thumbnails */}
             <div className="d-flex flex-column gap-3 mb-5">
               {[
-                { src: "/delasandri-pictures/11.png", alt: "Exterior of Delasandri Lane women's sober home", label: "Real Homes, Real Community", desc: "5 fully furnished residences you can tour before committing." },
-                { src: "/vantage-pictures/6.png", alt: "Living room at Vantage Pointe", label: "Structured, Not Strict", desc: "Accountability built around your recovery — not rules for rules' sake." },
+                { src: "/delasandri-pictures/11.png", alt: "Exterior of Delasandri Lane women's sober home", label: "Real Homes, Real Community", desc: "4 fully furnished residences you can tour before committing." },
+                { src: "/delasandri-pictures/6.png", alt: "Living room at Delasandri Lane", label: "Structured, Not Strict", desc: "Accountability built around your recovery — not rules for rules' sake." },
                 { src: "/sue-drive-pictures/7.png", alt: "Kitchen at Sue Drive sober living", label: "24/7 Peer & Staff Support", desc: "House managers live on-site and are reachable around the clock." },
               ].map((f, i) => (
                 <SlideUp key={f.label} delay={0.2 + i * 0.1}>

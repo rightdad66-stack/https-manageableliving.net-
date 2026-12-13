@@ -33,19 +33,19 @@ export default function AboutSection() {
           <div className="col-lg-5">
             <FadeIn delay={0.2}>
               <div className="d-flex flex-column gap-3 h-100">
-                {/* Main photo — Vantage Pointe exterior */}
+                {/* Main photo — Idaho Drive interior */}
                 <div className="rounded-4 overflow-hidden shadow-lg position-relative flex-fill" style={{ minHeight: "320px" }}>
                   <Image
-                    src="/vantage-pictures/2.png"
-                    alt="Manageable Living Vantage Pointe sober living home exterior in League City TX"
+                    src="/idaho-drive-pictures/7.png"
+                    alt="Manageable Living Idaho Drive sober living home kitchen in League City TX"
                     fill
-                    style={{ objectFit: "cover", objectPosition: "center 30%" }}
+                    style={{ objectFit: "cover", objectPosition: "center 40%" }}
                     sizes="(max-width: 992px) 100vw, 42vw"
                     loading="lazy"
                   />
                   <div style={{ position: "absolute", inset: 0, background: "linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 50%)" }} />
                   <div style={{ position: "absolute", bottom: "1rem", left: "1.25rem" }}>
-                    <div className="text-white fw-bold" style={{ fontSize: "0.75rem", letterSpacing: "0.08em", textTransform: "uppercase" }}>Vantage Pointe</div>
+                    <div className="text-white fw-bold" style={{ fontSize: "0.75rem", letterSpacing: "0.08em", textTransform: "uppercase" }}>Idaho Drive</div>
                     <div style={{ color: "rgba(255,255,255,0.6)", fontSize: "0.65rem" }}>League City, TX</div>
                   </div>
                 </div>

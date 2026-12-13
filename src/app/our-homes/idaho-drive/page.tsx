@@ -363,12 +363,12 @@ export default function IdahoDrivePage() {
                   </div>
                 </div>
 
-                {/* Other men's home */}
+                {/* Explore all homes */}
                 <div className="mt-3 p-3 rounded-4 bg-charcoal shadow-sm">
-                  <div className="fw-bold mb-2" style={{ fontSize: "0.75rem", color: "#333", letterSpacing: "0.06em", textTransform: "uppercase" }}>Other Men's Home</div>
-                  <Link href="/our-homes/vantage-pointe/" className="d-flex align-items-center gap-2 text-decoration-none" style={{ color: "#333" }}>
-                    <span style={{ background: "#d2af78", color: "#000", fontSize: "0.6rem", fontWeight: 700, borderRadius: "4px", padding: "2px 6px" }}>Home 2</span>
-                    <span style={{ fontSize: "0.8rem" }}>Vantage Pointe — League City</span>
+                  <div className="fw-bold mb-2" style={{ fontSize: "0.75rem", color: "#333", letterSpacing: "0.06em", textTransform: "uppercase" }}>All Residences</div>
+                  <Link href="/our-homes/" className="d-flex align-items-center gap-2 text-decoration-none" style={{ color: "#333" }}>
+                    <span style={{ background: "#d2af78", color: "#000", fontSize: "0.6rem", fontWeight: 700, borderRadius: "4px", padding: "2px 6px" }}>4 Homes</span>
+                    <span style={{ fontSize: "0.8rem" }}>View All 4 Sober Living Homes</span>
                     <svg fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" width="14" height="14" className="ms-auto"><path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
                   </Link>
                 </div>

@@ -65,32 +65,25 @@ const homes = [
     badge: "Home 1",
   },
   {
-    href: "/our-homes/vantage-pointe/",
-    label: "Vantage Pointe",
-    city: "League City, TX",
-    desc: "315 Vantage Pointe Circle — large communal spaces.",
-    badge: "Home 2",
-  },
-  {
     href: "/our-homes/delasandri/",
     label: "Delasandri Lane",
     city: "Kemah, TX",
     desc: "1010 Delasandri Ln — close to the waterfront.",
-    badge: "Home 3",
+    badge: "Home 2",
   },
   {
     href: "/our-homes/sue-drive/",
     label: "Sue Drive",
     city: "Kemah, TX",
     desc: "1009 Sue Dr — quiet residential street.",
-    badge: "Home 4",
+    badge: "Home 3",
   },
   {
     href: "/our-homes/cottage-delasandri/",
     label: "Cottage at Delasandri",
     city: "Kemah, TX",
     desc: "1011 Sue Dr — intimate cottage-style living.",
-    badge: "Home 5",
+    badge: "Home 4",
   },
 ];
 

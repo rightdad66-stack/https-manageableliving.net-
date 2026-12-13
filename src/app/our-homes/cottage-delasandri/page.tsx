@@ -413,8 +413,8 @@ export default function CottageDelasandriPage() {
                   <div className="fw-bold mb-2" style={{ fontSize: "0.75rem", color: "#333", letterSpacing: "0.06em", textTransform: "uppercase" }}>Other Women's Homes</div>
                   <div className="d-flex flex-column gap-2">
                     {[
-                      { href: "/our-homes/delasandri/", badge: "Home 3", label: "Delasandri Lane — Kemah" },
-                      { href: "/our-homes/sue-drive/", badge: "Home 4", label: "Sue Drive — Kemah" },
+                      { href: "/our-homes/delasandri/", badge: "Home 2", label: "Delasandri Lane — Kemah" },
+                      { href: "/our-homes/sue-drive/", badge: "Home 3", label: "Sue Drive — Kemah" },
                     ].map((h) => (
                       <Link key={h.href} href={h.href} className="d-flex align-items-center gap-2 text-decoration-none" style={{ color: "#333" }}>
                         <span style={{ background: "#d2af78", color: "#000", fontSize: "0.6rem", fontWeight: 700, borderRadius: "4px", padding: "2px 6px" }}>{h.badge}</span>

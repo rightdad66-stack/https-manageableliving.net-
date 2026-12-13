@@ -56,7 +56,6 @@ export default function Page() {
           <ul className="list-unstyled mb-0 d-flex flex-column gap-3">
             <li><a href="/our-homes/" className="text-decoration-none text-light fw-medium hover-warning">Our Homes Overview</a></li>
             <li><a href="/our-homes/idaho-drive/" className="text-decoration-none text-secondary small d-block ms-3 hover-warning">League City — Idaho Drive Home</a></li>
-            <li><a href="/our-homes/vantage-pointe/" className="text-decoration-none text-secondary small d-block ms-3 hover-warning">League City — Vantage Pointe Home</a></li>
             <li><a href="/our-homes/delasandri/" className="text-decoration-none text-secondary small d-block ms-3 hover-warning">Kemah — Delasandri Lane Home</a></li>
             <li><a href="/our-homes/cottage-delasandri/" className="text-decoration-none text-secondary small d-block ms-3 hover-warning">Kemah — Cottage at Delasandri</a></li>
             <li><a href="/our-homes/sue-drive/" className="text-decoration-none text-secondary small d-block ms-3 hover-warning">Kemah — Sue Drive Home</a></li>

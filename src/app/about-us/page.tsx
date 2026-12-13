@@ -33,7 +33,7 @@ export default function AboutUsPage() {
             <SlideUp delay={0.2} className="col-lg-6">
               <h2 className="mb-4">Safe Homes.<br />Structured Programs.</h2>
               <p className="text-secondary" style={{ lineHeight: 1.7 }}>
-                We operate five professionally managed sober living homes across League City and Kemah, Texas. Each home is thoughtfully furnished, drug-free, and located in a safe, quiet neighborhood close to meetings, employment, and essential services. Our homes are more than just a place to stay — they are the foundation of a new beginning.
+                We operate four professionally managed sober living homes across League City and Kemah, Texas. Each home is thoughtfully furnished, drug-free, and located in a safe, quiet neighborhood close to meetings, employment, and essential services. Our homes are more than just a place to stay — they are the foundation of a new beginning.
               </p>
               <p className="text-secondary" style={{ lineHeight: 1.7 }}>
                 Our dedicated recovery programs are designed to meet residents where they are. From Men&apos;s and Women&apos;s Sober Living, 12-Step Integration, and Life Skills Development, to Job-Friendly Housing and Aftercare Support, we equip our residents with the practical knowledge and real-world tools to thrive in a fully independent life.
@@ -46,7 +46,7 @@ export default function AboutUsPage() {
               </p>
             </SlideUp>
             <FadeIn delay={0.3} className="col-lg-6 d-flex align-items-center" aria-hidden="true">
-              <img src="/idaho-drive-pictures/1.png" alt="Manageable Living Sober Living Home" className="img-fluid rounded-4 shadow" width="800" height="650" loading="lazy" decoding="async" style={{ objectFit: "cover", minHeight: "400px" }} />
+              <img src="/cottage-pictures/6.png" alt="Bright modern kitchen and communal space at Manageable Living sober living home" className="img-fluid rounded-4 shadow" width="800" height="650" loading="lazy" decoding="async" style={{ objectFit: "cover", minHeight: "400px" }} />
             </FadeIn>
           </div>
 

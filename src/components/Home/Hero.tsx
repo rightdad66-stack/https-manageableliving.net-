@@ -80,7 +80,7 @@ export default function Hero() {
                   "Safe, drug-free residential housing",
                   "Structured environments with 24/7 support",
                   "Peer-driven recovery communities",
-                  "5 homes across League City & Kemah, TX",
+                  "4 homes across League City & Kemah, TX",
                   "Seamless coordination with treatment centers",
                 ].map((item) => (
                   <li key={item} className="d-flex align-items-center gap-3">

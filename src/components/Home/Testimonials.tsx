@@ -21,10 +21,10 @@ const reviews = [
   },
   {
     quote: "Manageable Living treated me with dignity from day one. The coordination with my treatment team was seamless and the peer support was something I didn't know I needed.",
-    name: "David K.",
-    home: "Vantage Pointe — League City",
-    photo: "/vantage-pictures/6.png",
-    photoAlt: "Vantage Pointe living room",
+    name: "Rachel K.",
+    home: "Delasandri Lane — Kemah",
+    photo: "/delasandri-pictures/6.png",
+    photoAlt: "Delasandri Lane living room",
   },
 ];
 

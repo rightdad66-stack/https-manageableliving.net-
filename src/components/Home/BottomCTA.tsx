@@ -6,9 +6,9 @@ import SlideUp from "../SlideUp";
 export default function BottomCTA() {
   return (
     <section className="position-relative text-light py-5 text-center overflow-hidden" style={{ minHeight: "520px" }}>
-      {/* Background: Vantage Pointe exterior as full bleed */}
+      {/* Background: Delasandri Lane exterior as full bleed */}
       <Image
-        src="/vantage-pictures/2.png"
+        src="/delasandri-pictures/11.png"
         alt="Manageable Living sober home exterior"
         fill
         style={{ objectFit: "cover", objectPosition: "center 35%" }}
@@ -20,11 +20,10 @@ export default function BottomCTA() {
 
       <div className="container position-relative py-lg-5" style={{ zIndex: 1 }}>
 
-        {/* Photo strip — 5 home thumbnails */}
+        {/* Photo strip — 4 home thumbnails */}
         <SlideUp className="d-flex justify-content-center gap-2 mb-5 flex-wrap">
           {[
             { src: "/idaho-drive-pictures/7.png", label: "Idaho Drive" },
-            { src: "/vantage-pictures/6.png", label: "Vantage Pointe" },
             { src: "/delasandri-pictures/11.png", label: "Delasandri" },
             { src: "/sue-drive-pictures/2.png", label: "Sue Drive" },
             { src: "/cottage-pictures/1.png", label: "Cottage" },

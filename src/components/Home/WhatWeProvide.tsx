@@ -7,7 +7,7 @@ const photoBg = [
   "/delasandri-pictures/6.png",
   "/idaho-drive-pictures/9.png",
   "/sue-drive-pictures/7.png",
-  "/vantage-pictures/6.png",
+  "/idaho-drive-pictures/7.png",
   "/cottage-pictures/7.png",
   "/delasandri-pictures/7.png",
 ];
